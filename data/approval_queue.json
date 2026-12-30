@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "customer_message": "I want a refund for my order.",
+        "ai_response": "Your refund request requires further review.",
+        "status": "Rejected"
+    },
+    {
+        "id": 2,
+        "customer_message": "I want a refund for my order.",
+        "ai_response": "Your refund request requires further review.",
+        "status": "Approved"
+    },
+    {
+        "id": 3,
+        "customer_message": "I want a refund for my order.",
+        "ai_response": "Your refund request requires further review.",
+        "status": "Approved"
+    },
+    {
+        "id": 4,
+        "customer_message": "I want a refund for my order.",
+        "ai_response": "Your refund request requires further review.",
+        "status": "Approved"
+    },
+    {
+        "id": 5,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "Thank you for reaching out. According to our policy, products that are damaged by the customer are not eligible for return or replacement. Because the policy does not cover this situation, I recommend contacting customer support for further assistance.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 6,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "I\u2019m sorry to hear that your item arrived damaged. According to our policy, only products that are unused and returned with their original packaging are eligible for return, and products damaged by the customer are not eligible for return. Because the policy does not cover damage that occurs during shipping or upon arrival, we aren\u2019t able to determine the next steps here. Please contact our customer support team for clarification and assistance.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 7,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "I\u2019m sorry to hear that your item arrived damaged. According to our policy, products that are damaged by the customer are not eligible for a return, and all returns must be unused and come back in their original packaging. Because the policy does not specify how to handle items that arrive damaged due to shipping or other reasons, I\u2019m unable to determine the next steps based on the information provided.  \n\nPlease contact customer support for further assistance and clarification regarding a replacement.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 8,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "I\u2019m sorry to hear that your item arrived damaged. According to our policy, returns are only accepted for unused items that are returned with their original packaging, and we cannot determine eligibility for damage that may have occurred during shipping.  \n\nPlease contact our customer support team for clarification and to discuss next steps. Thank you for your understanding.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 9,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "I\u2019m sorry to hear that your item arrived damaged.  \nAccording to our current policy, we can only process returns for products that are unused and returned in their original packaging, and items damaged by the customer are not eligible for return. Because the policy does not specify how to handle damage that occurs during shipment, I\u2019m unable to make a decision based on the information available.\n\nPlease contact our customer support team for clarification and to discuss your options. Thank you for your understanding.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 10,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "Hi there,\n\nThank you for reaching out. Our policy states that products damaged by the customer are not eligible for return, and items must be unused and shipped back with their original packaging. Since the policy does not cover this situation, I\u2019m unable to determine the next steps at this time.\n\nPlease contact customer support for clarification and assistance. We\u2019re happy to help once we have more details.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 11,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "I\u2019m sorry to hear that your item arrived damaged.  \nAccording to our return policy, products that are damaged by the customer are not eligible for return. The policy also requires items to be unused and returned with their original packaging. Because we can\u2019t determine from the information provided whether the damage was caused by the customer or during shipping, I\u2019m unable to confirm whether a replacement is covered.\n\nPlease contact our customer support team for clarification and to discuss possible next steps. Thank you for your understanding.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 12,
+        "customer_message": "My product arrived damaged. I want a replacement.",
+        "ai_response": "Hello,\n\nThank you for reaching out. According to our return policy, products that are damaged by the customer are not eligible for return. Because the policy does not specify how to handle damage that occurs during shipment, I\u2019m unable to determine eligibility for a replacement at this time.\n\nPlease contact customer support for further assistance with this issue.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 13,
+        "customer_message": "I want to return my damaged product.",
+        "ai_response": "Hello,\n\nThank you for reaching out. Our return policy requires that products be unused and returned in their original packaging. Additionally, items that are damaged by the customer are not eligible for return.\n\nBecause we don\u2019t have information on whether the damage was caused by the customer, the policy does not specify a resolution for this situation. Please contact our customer support team for further assistance. \n\nThank you for your understanding.",
+        "status": "Pending Approval"
+    },
+    {
+        "id": 14,
+        "customer_message": "I want to return my damaged product",
+        "ai_response": "Thank you for reaching out. According to our return policy, products that are damaged by the customer are not eligible for return. Items must also be unused and returned with their original packaging.  \n\nI\u2019m sorry we can\u2019t accept a return for this item. If you have any further questions or need clarification, please contact our customer support team for assistance.",
+        "status": "Pending Approval"
+    }
+]
